@@ -5,7 +5,7 @@ Hoe heb ik dit project gemaakt?
 - voer het commando in: `composer about`
 - als je nu informatie ziet over het programma composer is je voorbereiding klaar; als je een foutmelding krijg is composer niet goed geinstalleerd. Download en installeer dan Composer [https://getcomposer.org/doc/00-intro.md#installation-windows] - volg de stappen bij "installation - windows", sluit daarna je dosbox, herstart je computer, open een nieuwe dosbox, en probeer nogmaals het bovenstaande composer commando.
 
-#Stappen
+#Stappen om Blade te laten werken
 - maak een nieuwe repository
 - clone repository to a local folder (je krijgt nu een nieuwe lege map, hierin komt je project)
 - google naar "laravel blade standalone" en vind (PhiloNL/Laravel-Blade)[https://github.com/PhiloNL/Laravel-Blade]
@@ -48,4 +48,25 @@ Hoe heb ik dit project gemaakt?
     
     $blade = new Blade($views, $cache);
     echo $blade->view()->make('index')->render();
+```
+
+# Stappen om een stukje HTML code te downloaden met Curl
+- wijzig de inhoud van `views/index.blade.php` naar `{{ $html }}`
+- wijzig de inhoud van `index.php` naar:
+```
+<?php
+
+require 'vendor/autoload.php';
+use Philo\Blade\Blade;
+$views = __DIR__ . '/views';
+$cache = __DIR__ . '/cache';
+$blade = new Blade($views, $cache);
+
+// load an html page
+$url = "https://github.com/petersnoek";
+$curl = curl_init($url);
+curl_setopt($curl, CURLOPT_RETURNTRANSFER, TRUE);
+$html = curl_exec($curl);
+
+echo $blade->view()->make('index')->with('html', $html)->render();
 ```
