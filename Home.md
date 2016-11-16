@@ -23,14 +23,13 @@ Hoe heb ik dit project gemaakt?
 - maak in je views map een nieuw bestand `hello.blade.php` en maak hier een heel eenvoudige html pagina met "hallo wereld" bericht
 - maak een index.php en geef dit de volgende inhoud:
 
-`
-require 'vendor/autoload.php';
 
-use Philo\Blade\Blade;
-
-$views = __DIR__ . '/views';
-$cache = __DIR__ . '/cache';
-
-$blade = new Blade($views, $cache);
-echo $blade->view()->make('hello')->render();
-`
+    require 'vendor/autoload.php';
+    
+    use Philo\Blade\Blade;
+    
+    $views = __DIR__ . '/views';
+    $cache = __DIR__ . '/cache';
+    
+    $blade = new Blade($views, $cache);
+    echo $blade->view()->make('hello')->render();
