@@ -20,6 +20,7 @@ Hoe heb ik dit project gemaakt?
 - je hebt nu een nieuw mapje "vendor" gekregen met composer, doctrine, illuminate, paragonie, philo, psr, symfony en autoload.php
 - je hebt nu ook een composer.lock file gekregen met daarin de versies die door composer zijn binnengehaald.
 - maak in je projectmap nieuwe directories `cache` en `views`
+- als je op een mac of linux machine werkt, moet je de map cache de juiste rechten geven via de terminal: `chmod 777 cache`
 - maak in je views map een nieuw bestand `index.blade.php` en maak hier een heel eenvoudige html pagina met "hallo wereld" bericht, ongeveer zo:
 
 ```
