@@ -55,7 +55,7 @@ Hoe heb ik dit project gemaakt?
 ```
 {{ $html }}
 ```
-- wijzig de inhoud van `index.php` en voeg onderstaande code toe na de regel $blade =:
+- wijzig de inhoud van `index.php`; vervang de laatste regel (echo $blade ...) in onderstaande code
 ```
 // load an html page
 $url = "https://github.com/petersnoek";
