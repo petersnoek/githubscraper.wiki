@@ -51,7 +51,10 @@ Hoe heb ik dit project gemaakt?
 ```
 
 # Stappen om een stukje HTML code te downloaden met Curl
-- wijzig de inhoud van `views/index.blade.php` naar `{{ $html }}`
+- wijzig de inhoud van `views/index.blade.php` naar 
+```
+{{ $html }}
+```
 - wijzig de inhoud van `index.php` naar:
 ```
 <?php
