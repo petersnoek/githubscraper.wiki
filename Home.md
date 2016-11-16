@@ -55,16 +55,8 @@ Hoe heb ik dit project gemaakt?
 ```
 {{ $html }}
 ```
-- wijzig de inhoud van `index.php` naar:
+- wijzig de inhoud van `index.php` en voeg onderstaande code toe na de regel $blade =:
 ```
-<?php
-
-require 'vendor/autoload.php';
-use Philo\Blade\Blade;
-$views = __DIR__ . '/views';
-$cache = __DIR__ . '/cache';
-$blade = new Blade($views, $cache);
-
 // load an html page
 $url = "https://github.com/petersnoek";
 $curl = curl_init($url);
